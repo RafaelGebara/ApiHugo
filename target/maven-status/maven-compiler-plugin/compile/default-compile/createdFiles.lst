@@ -1,0 +1,9 @@
+com\mobiledisciplina\controller\ApiController.class
+com\mobiledisciplina\dto\LoginResponse.class
+com\mobiledisciplina\entity\Jogo.class
+com\mobiledisciplina\ApiJogosApplication.class
+com\mobiledisciplina\service\JogoService.class
+com\mobiledisciplina\service\AuthService.class
+com\mobiledisciplina\repository\JogoRepository.class
+com\mobiledisciplina\dto\JogoDTO.class
+com\mobiledisciplina\dto\LoginRequest.class
